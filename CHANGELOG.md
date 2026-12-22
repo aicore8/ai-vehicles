@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.4.2](https://github.com/aicore8/ai-vehicles/compare/v0.4.1...v0.4.2) (2026-12-22)
+
+
+### Documentation
+
+* **rules:** match the note to the current code ([74609ee](https://github.com/aicore8/ai-vehicles/commit/74609eeedfeb8fa35b490be2acdfde9acad8ac1d))
+
 ## [0.4.1](https://github.com/aicore8/ai-vehicles/compare/v0.4.0...v0.4.1) (2026-11-18)
 
 
